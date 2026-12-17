@@ -1,0 +1,11 @@
+# macOS folder settings
+.DS_Store
+
+# Data files stay out of the repository, except the public demo data
+*.RData
+*.rds
+*.csv
+*.tsv
+*.tabular
+*.xlsx
+!demo_data.RData
